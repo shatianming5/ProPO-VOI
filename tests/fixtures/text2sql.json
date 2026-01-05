@@ -1,0 +1,9 @@
+[
+  {
+    "question_id": 1,
+    "question": "How many users are there?",
+    "db_id": "test_db",
+    "query": "SELECT COUNT(*) FROM users"
+  }
+]
+
